@@ -1,0 +1,7 @@
+.hero {
+    background-image: url("https://images.pexels.com/photos/1654489/pexels-photo-1654489.jpeg");
+    background-size: cover;
+    background-position: center;
+    min-height: 400px;
+    color: white;
+}
